@@ -58,7 +58,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     </form>
 
     <p>Don't have an account? <a href="signin.html">Register here</a></p>
-        <p>Forgot Password? <a href="forgot_password.html">change here!</a></p>
+        <p>Forgot Password? <a href="forgot_password.php">change here!</a></p>
 
 
     

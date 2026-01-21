@@ -3,7 +3,7 @@ session_start();
 
 // Only allow admin
 if (!isset($_SESSION['role']) || $_SESSION['role'] !== 'admin') {
-    header("Location:/view/login.php");
+    header("Location:login.php");
     exit;
 }
 ?>
@@ -19,7 +19,7 @@ if (!isset($_SESSION['role']) || $_SESSION['role'] !== 'admin') {
     <nav class="navbar">
         <div class="logo"><a href="dashboard.php">QUIZ APP</a></div>
         <div class="nav-buttons">
-            <a href="profile.php"><button>PROFILE</button></a>
+            <!-- <a href="profile.php"><button>PROFILE</button></a> -->
             <a href="logout.php"><button>LOG OUT</button></a>
         </div>
     </nav>
@@ -27,9 +27,9 @@ if (!isset($_SESSION['role']) || $_SESSION['role'] !== 'admin') {
     <div class="main-content">
         <div class="sidebar">
             <ul>
-                <li><a href="admin/manage_users.php">Manage Users</a></li>
-                <li><a href="admin/assign_roles.php">Assign Roles</a></li>
-                <li><a href="admin/view_reports.php">View Reports</a></li>
+                <li><a href="manage_users.php">Manage Users</a></li>
+                <li><a href="statistic.php">Statistics</a></li>
+                <!-- <li><a href="admin/view_reports.php">View Reports</a></li> -->
             </ul>
         </div>
 

@@ -1,0 +1,52 @@
+ body {
+      font-family: Arial;
+      background: #f4f6f8;
+      padding: 20px;
+    }
+
+    h2 {
+      margin-bottom: 10px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: #fff;
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 8px;
+      text-align: center;
+    }
+
+    th {
+      background: #007bff;
+      color: white;
+    }
+
+    input, select, button {
+      padding: 6px;
+      margin: 4px;
+    }
+
+    .form-box {
+      background: #fff;
+      padding: 15px;
+      margin-bottom: 20px;
+    }
+
+    button {
+      background: #007bff;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+
+    button.delete {
+      background: red;
+    }
+
+    .secondary {
+      background: #6c757d;
+    }
