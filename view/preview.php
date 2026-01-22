@@ -35,11 +35,28 @@ if (isset($_POST['save_quiz'])) {
             
             mysqli_query($conn, $sql);
         }
+
+        // --- NEW: Add to Activity Log HERE (Once) ---
+        // This prevents duplicates on the dashboard
+        if (!isset($_SESSION['recent_activities'])) {
+            $_SESSION['recent_activities'] = [];
+        }
+        
+        $_SESSION['recent_activities'][] = [
+            'message' => 'Quiz saved successfully!',
+            'timestamp' => date('Y-m-d H:i:s')
+        ];
+        
+        // Limit log to 10 items
+        if (count($_SESSION['recent_activities']) > 10) {
+            array_shift($_SESSION['recent_activities']);
+        }
+        // ---------------------------------------------
     }
 
     // Now clear the session and redirect
     $_SESSION['questions'] = [];
-    header("Location: homepage_teacher.php?saved=success");
+    header("Location: homepage_teacher.php?saved=1");
     exit;
 }
 // --------------------------------------------
